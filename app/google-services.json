@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "413043140494",
+    "firebase_url": "https://esp-mdf-smart-farm-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "esp-mdf-smart-farm",
+    "storage_bucket": "esp-mdf-smart-farm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413043140494:android:d87817c4457d032a4b26df",
+        "android_client_info": {
+          "package_name": "com.example.smartfarming"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvL1FGJRCXmT-QeTShOxSDBcNfOzkiapw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

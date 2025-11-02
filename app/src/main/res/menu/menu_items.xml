@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/main_menu"
+        app:showAsAction="always"
+        android:title=""
+        android:icon="@drawable/menu">
+
+        <menu>
+
+            <item
+                android:id="@+id/environment"
+                android:title="Thông số môi trường"
+                app:showAsAction="never"
+                android:icon="@drawable/environment"/>
+
+            <item
+                android:id="@+id/plant"
+                android:title="Trạng thái khu vực"
+                app:showAsAction="never"
+                android:icon="@drawable/plant"/>
+
+            <item
+                android:id="@+id/settings"
+                android:title="Cài đặt"
+                app:showAsAction="never"
+                android:icon="@drawable/setting"/>
+
+            <item
+                android:id="@+id/logout"
+                android:title="Đăng xuất"
+                app:showAsAction="never"
+                android:icon="@drawable/logout"/>
+        </menu>
+    </item>
+
+</menu>

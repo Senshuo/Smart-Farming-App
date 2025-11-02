@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/autoActuators"
+        android:title="Auto Threshold"
+        android:icon="@drawable/watering_can"/>
+
+    <item
+        android:id="@+id/nodeSettings"
+        android:title="Node Information"
+        android:icon="@drawable/update_node"/>
+
+    <item
+        android:id="@+id/userManagement"
+        android:title="Users"
+        android:icon="@drawable/user_management"/>
+</menu>

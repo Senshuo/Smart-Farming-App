@@ -1,0 +1,18 @@
+<resources>
+    <array name="initial_slider_temp_values">
+        <item>20.0</item>
+        <item>70.0</item>
+    </array>
+    <array name="initial_slider_hum_values">
+        <item>30.0</item>
+        <item>50.0</item>
+    </array>
+    <array name="initial_slider_moist_values">
+        <item>40.0</item>
+        <item>90.0</item>
+    </array>
+    <array name="initial_slider_lux_values">
+        <item>50.0</item>
+        <item>80.0</item>
+    </array>
+</resources>

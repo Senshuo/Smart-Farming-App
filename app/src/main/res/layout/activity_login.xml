@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginSignUp.LoginActivity"
+    android:background="@drawable/background">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="30dp"
+        app:cardCornerRadius="30dp"
+        android:layout_centerInParent="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@drawable/custom_edittext">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Login"
+                android:textStyle="bold"
+                android:textSize="30sp"
+                android:textAlignment="center"
+                android:textColor="@color/light_teal"
+                android:layout_gravity="center_horizontal"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/signInMail"
+                android:background="@drawable/custom_edittext"
+                android:textSize="16sp"
+                android:layout_marginTop="20dp"
+                android:padding="10dp"
+                android:drawableLeft="@drawable/mail_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+                android:drawablePadding="10dp"
+                android:textColor="@color/black"
+                android:hint="Mail"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/signInPassword"
+                android:background="@drawable/custom_edittext"
+                android:layout_marginTop="10dp"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:drawableLeft="@drawable/lock_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+                android:drawablePadding="10dp"
+                android:hint="Password"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <CheckBox
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:id="@+id/checkBox"
+                    android:textColor="@color/light_teal"
+                    android:text="Remember me"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/textViewForgotPass"
+                    android:textAlignment="center"
+                    android:textColor="@color/light_teal"
+                    android:textSize="16sp"
+                    android:layout_marginStart="5dp"
+                    android:text="Forgot password?"/>
+            </LinearLayout>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/buttonSignIn"
+                android:background="@drawable/custom_edittext"
+                android:textColor="@color/white"
+                android:layout_marginTop="20dp"
+                android:text="Login"
+                android:textSize="30sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/textviewSignUp"
+                android:textAlignment="center"
+                android:layout_marginTop="10dp"
+                android:drawableLeft="@drawable/person_24dp_e3e3e3_fill0_wght400_grad0_opsz24"
+                android:drawablePadding="5dp"
+                android:textColor="@color/light_teal"
+                android:textSize="16sp"
+                android:layout_gravity="center_horizontal"
+                android:text="Not a user? Sign up here"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

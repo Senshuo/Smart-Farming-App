@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/edit_role"
+        android:title="Edit user role"
+        android:icon="@drawable/edit_user_management"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/edit_status"
+        android:title="Change user's status"
+        android:icon="@drawable/user_status"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/delete_user"
+        android:title="Delete user"
+        android:icon="@drawable/delete_user_management"
+        app:showAsAction="never"/>
+</menu>
